@@ -65,15 +65,6 @@ This updates:
 data\processed\travel_advisories.gpkg
 ```
 
-Current build output should look like:
-
-```text
-parse_usa: 219 matched rows
-parse_canada: 225 matched rows
-Countries with 2 source(s): 169
-LASTEXITCODE=0
-```
-
 ## Useful QGIS Filters
 
 Countries where both the U.S. and Canada have serious warnings:
@@ -136,7 +127,3 @@ sources_count
 last_checked_utc
 popup_html
 ```
-
-## Notes
-
-Most governments publish regional advisory areas as text, not machine-readable polygons. This project stores regional warnings in popup fields; country colors are based on country-level advisory ratings.
