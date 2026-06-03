@@ -1,0 +1,9 @@
+.pixi/
+__pycache__/
+*.pyc
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+qgis/*.qgz
+qgis/*.qgs

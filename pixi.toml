@@ -1,0 +1,31 @@
+[workspace]
+name = "qgis-travel-advisory-map"
+version = "0.1.0"
+description = "QGIS project that maps multi-government travel advisories as styled safety layers."
+authors = ["Andy K"]
+channels = ["conda-forge"]
+platforms = ["win-64", "linux-64", "osx-64", "osx-arm64"]
+
+[tasks]
+build = "python scripts/build_travel_advisory_gpkg.py"
+clean = "python -c \"from pathlib import Path; import shutil; [p.unlink() for p in Path('data/raw').glob('*') if p.is_file()]; gpkg=Path('data/processed/travel_advisories.gpkg'); gpkg.unlink() if gpkg.exists() else None\""
+rebuild = { depends-on = ["clean", "build"] }
+check = "python -m compileall scripts"
+info = "python -c \"print('Run: pixi run build'); print('Then open QGIS and run scripts/qgis_create_project.py in the QGIS Python Console.')\""
+qgis-project-note = "python -c \"print('QGIS project creation requires QGIS/PyQGIS. Open QGIS > Python Console > run scripts/qgis_create_project.py')\""
+
+[dependencies]
+python = ">=3.11,<3.13"
+geopandas = "*"
+pandas = "*"
+requests = "*"
+beautifulsoup4 = "*"
+lxml = "*"
+pycountry = "*"
+rapidfuzz = "*"
+pyogrio = "*"
+shapely = "*"
+certifi = "*"
+
+[pypi-dependencies]
+# Keep empty if conda-forge has everything.

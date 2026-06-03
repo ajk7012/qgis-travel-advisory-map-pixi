@@ -1,0 +1,9 @@
+geopandas
+pandas
+requests
+beautifulsoup4
+lxml
+pycountry
+rapidfuzz
+pyogrio
+shapely
