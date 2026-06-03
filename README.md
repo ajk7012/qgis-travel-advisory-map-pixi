@@ -13,7 +13,7 @@ In QGIS:
 3. Run:
 
    ```text
-   C:\Users\toddk\Downloads\qgis-travel-advisory-map-pixi\scripts\qgis_create_project.py
+   qgis-travel-advisory-map-pixi\scripts\qgis_create_project.py
    ```
 
 This loads the existing GeoPackage as styled QGIS layers and saves:
